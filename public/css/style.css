@@ -1,0 +1,89 @@
+body{
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+.container{
+    flex: 1;
+}
+
+.navbar{
+    height: 5rem;
+    background-color: #f8f9fa;
+}
+
+.fa-compass{
+    color: rgb(255, 0, 81);
+    font-size: 2rem;
+    
+}
+.nav-link{
+    color: black!important;
+}
+
+.f-info-links a{
+    text-decoration: none;
+    color: black;
+}
+.f-info-links a:hover{
+    text-decoration: underline;
+    color: black;
+}
+
+.f-info-socials,.f-info-links,.f-info-brand {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.f-info-socials i{
+    font-size: 1.5rem;
+    color: black;
+    margin-right: 1rem;
+}
+
+.f-info{
+    text-align: center;
+    display: flex;
+    height: 8rem;
+    background-color: grey;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: space-evenly;
+}
+
+.listing-card{
+    margin-bottom: 1rem;
+    border: none !important;
+
+}
+
+.card-img-top{
+    width: 100% ! important;
+    object-fit: cover ! important;
+    border-radius: 1rem !important;
+}
+.card-img-top:hover{
+    transform: scale(1.05);
+    transition: 0.3s;
+}
+
+.card-body{
+    padding: 0px !important;
+}
+
+.card-text{
+    font-weight: 500;
+}
+
+.show-img{
+    height: 30vh;
+}
+
+.btns{
+    display: flex;
+}
+
+.show-card{
+    padding: 0 0 0 0 !important;
+}
